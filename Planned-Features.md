@@ -1,8 +1,14 @@
 ## Planned Features
 * Registration of attendees
+* Register interest before tickets open for sale
+* Send updates to groups of people (registered attendees, interested people, sponsors)
 * Tracking / management of sponsors
 * CFP collection, rating system that ties into a conference scheduling system
 * Scheduling system
+
+## Simplification and/or Opinionated Decisions
+* Use SendGrid for email
+
 
 
 ## Implemented Features
