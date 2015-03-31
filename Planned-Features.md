@@ -3,7 +3,7 @@
 * Register interest before tickets open for sale
 * Send updates to groups of people (registered attendees, interested people, sponsors)
 * Tracking / management of sponsors
-* CFP collection, rating system that ties into a conference scheduling system
+* Call For Proposals (CFP_ collection, rating system that ties into a conference scheduling system
 * Scheduling system
 * Task management - Track tasks and assign them to users, also attach/reference speakers/sponsors so that when you're working with a sponsor/speaker you can see tasks associated with them.
 * Budget / Finances - Should also update based on ticket sales and sponsorships as they come in.
