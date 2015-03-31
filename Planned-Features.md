@@ -8,6 +8,7 @@
 * Task management - Track tasks and assign them to users, also attach/reference speakers/sponsors so that when you're working with a sponsor/speaker you can see tasks associated with them.
 * Budget / Finances - Should also update based on ticket sales and sponsorships as they come in.
 * API for mobile app consumption - list speakers, talks, sponsors, events, news
+* Static site generator for Conference public website
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
@@ -15,6 +16,6 @@
 * Postgres Database
 * Dockerized deployment, with built-in support for standard 12 Factor application methodology (get config from environment, etc)
 * Stripe for payments for now, possibly swappable later?
-
+* Use hugo libraries to generate static website for conference from dynamic data?
 
 ## Implemented Features
