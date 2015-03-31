@@ -7,6 +7,7 @@
 * Speaker
 * Speaker Candidate (submitted CFP)
 * Session (talk, tutorial, etc that consumes a room)
+* Track (single track conferences have one default track, others have multiples)
 * Administrator(s)
 * Sponsor Administrator - maybe let them manage/upload marketing material, logo, etc
 * Ticket
