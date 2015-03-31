@@ -9,6 +9,8 @@
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
 * Prefer Go-powered third party vendors (like SendGrid, DataDog, etc)
+* Postgres Database
+* Dockerized deployment, with built-in support for standard 12 Factor application methodology (get config from environment, etc)
 
 
 ## Implemented Features
