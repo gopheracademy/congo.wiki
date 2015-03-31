@@ -21,5 +21,6 @@
 * Stripe for payments for now, possibly swappable later?
 * Use hugo libraries to generate static website for conference from dynamic data?
 * AuthBoss for authz/authn
+* It would be nice if we could assume something like S3 for storage so we could upload assets and other binaries.
 
 ## Implemented Features
