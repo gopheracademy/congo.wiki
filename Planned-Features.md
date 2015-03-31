@@ -9,6 +9,7 @@
 * Budget / Finances - Should also update based on ticket sales and sponsorships as they come in.
 * API for mobile app consumption - list speakers, talks, sponsors, events, news
 * Static site generator for Conference public website
+* Admin dashboard with graphs and statistics on dates, tickets sold, conference revenue, budget shortfall, etc.
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
