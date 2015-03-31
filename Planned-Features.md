@@ -18,5 +18,6 @@
 * Dockerized deployment, with built-in support for standard 12 Factor application methodology (get config from environment, etc)
 * Stripe for payments for now, possibly swappable later?
 * Use hugo libraries to generate static website for conference from dynamic data?
+* AuthBoss for authz/authn
 
 ## Implemented Features
