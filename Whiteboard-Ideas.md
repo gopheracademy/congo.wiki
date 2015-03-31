@@ -6,6 +6,8 @@ It would be most simple to have a single binary deployment for both the static a
 
 # Feature Ideas
 
+GopherCon
+
 * [DP](https://github.com/TheDahv) - Organizer Financial Dashboard
   * Tickets sold/available
   * Revenue expected/actual
@@ -14,3 +16,7 @@ It would be most simple to have a single binary deployment for both the static a
   * Probably a simple wrapper around Dropbox, Google Drive, etc...simplify logging in and finding documents
   * Contracts, insurance policies, press release, etc.
   
+# Back-End Concerns
+
+* [DP](https://github.com/TheDahv) - Ticketing Provider interface for swappable ticketing systems
+  * The real decision here is whether to defer this abstraction until a later time and just implement for Tito for 
