@@ -8,6 +8,10 @@ It would be most simple to have a single binary deployment for both the static a
 
 GopherCon
 
+* [DP](https://github.com/TheDahv) - Schedule editor and API
+  * Calendaring and scheduling can be hard. There are various efforts that have built companies around this ([Sched](https://sched.org/), [Time.ly](http://time.ly/))
+  * Would respect sessions, tracks
+  * A schedule API could a) ease building of display, b) support embeddable widgets on other sites for cross-promotion
 * [DP](https://github.com/TheDahv) - Organizer Financial Dashboard
   * Tickets sold/available
   * Revenue expected/actual
