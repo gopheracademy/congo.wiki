@@ -8,7 +8,7 @@
 * Task management - Track tasks and assign them to users, also attach/reference speakers/sponsors so that when you're working with a sponsor/speaker you can see tasks associated with them.
 * Budget / Finances - Should also update based on ticket sales and sponsorships as they come in.
 * API for mobile app consumption - list speakers, talks, sponsors, events, news
-* Static site generator for Conference public website
+* Static site generator for Conference public website? Or have templated conference public website served from the dynamic data in Congo.
 * Admin dashboard with graphs and statistics on dates, tickets sold, conference revenue, budget shortfall, etc.
 * Social integration (I just signed up for GopherCon2016 - via standard social outlets)
 
