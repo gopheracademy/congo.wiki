@@ -8,7 +8,7 @@
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
-
+* Prefer Go-powered third party vendors (like SendGrid, DataDog, etc)
 
 
 ## Implemented Features
