@@ -7,6 +7,7 @@
 * Scheduling system
 * Task management - Track tasks and assign them to users, also attach/reference speakers/sponsors so that when you're working with a sponsor/speaker you can see tasks associated with them.
 * Budget / Finances - Should also update based on ticket sales and sponsorships as they come in.
+* API for mobile app consumption - list speakers, talks, sponsors, events, news
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
