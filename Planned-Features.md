@@ -11,6 +11,7 @@
 * Static site generator for Conference public website? Or have templated conference public website served from the dynamic data in Congo.
 * Admin dashboard with graphs and statistics on dates, tickets sold, conference revenue, budget shortfall, etc.
 * Social integration (I just signed up for GopherCon2016 - via standard social outlets)
+* Manage multiple conferences over multiple iterations (GopherCon 2015, GopherCon 2016, GopherCon East Fall, GopherCon West Spring)
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
