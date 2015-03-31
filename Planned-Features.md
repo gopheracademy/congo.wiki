@@ -10,6 +10,7 @@
 * API for mobile app consumption - list speakers, talks, sponsors, events, news
 * Static site generator for Conference public website
 * Admin dashboard with graphs and statistics on dates, tickets sold, conference revenue, budget shortfall, etc.
+* Social integration (I just signed up for GopherCon2016 - via standard social outlets)
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
