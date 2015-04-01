@@ -14,3 +14,4 @@
 * Room (with attributes on sizing, capacity)
 * News Item
 * Event (external things that don't consume a conference room) -- pub crawl, 5k run
+* Vendor
