@@ -19,6 +19,9 @@ GopherCon
 * [DP](https://github.com/TheDahv) - Document management
   * Probably a simple wrapper around Dropbox, Google Drive, etc...simplify logging in and finding documents
   * Contracts, insurance policies, press release, etc.
+
+* [SB](https://github.com/sbinet) - video conference integration
+  * it would be great to integrate (with multiple backends?) with a video conference solution so [congo](https://github.com/gopheracademy/congo) conference can also be attended remotely.
   
 # Back-End Concerns
 
