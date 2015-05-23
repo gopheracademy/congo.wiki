@@ -4,6 +4,10 @@ We'll prioritize them or flesh them out more
 {deployment}
 It would be most simple to have a single binary deployment for both the static and dynamic bits of congo (admin + conference website)  That may not be ideal for other reasons, but a single app that serves the admin, cfp, conference website, etc, would be easiest to deploy.
 
+* As much as I dislike Javascript, it makes sense for the main congo app to be 100% REST and have consumers that publish/edit that data.  The admin site can be a consumer/producer.  Individual conference sites can be consumers.
+
+* Generators are the future.  We should make a conference site generator that produces an unstyled front-end app that consumes the congo API for a specific conference-id/key
+
 # Feature Ideas
 
 GopherCon
