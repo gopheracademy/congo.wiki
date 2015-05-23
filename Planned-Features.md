@@ -12,6 +12,7 @@
 * Admin dashboard with graphs and statistics on dates, tickets sold, conference revenue, budget shortfall, etc.
 * Social integration (I just signed up for GopherCon2016 - via standard social outlets)
 * Manage multiple conferences over multiple iterations (GopherCon 2015, GopherCon 2016, GopherCon East Fall, GopherCon West Spring)
+* Complete website integration (as content API? or hugo generator integration?) Should make the website for us based on the details we've entered in the application
 
 ## Simplification and/or Opinionated Decisions
 * Use SendGrid for email
