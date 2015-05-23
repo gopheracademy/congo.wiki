@@ -23,7 +23,7 @@ Managing speakers and a CFP is a big process.  Proposals, blind voting, scheduli
 
 Then there's the website(s) which drive us crazy.  We have all this data somewhere else - or in a dozen other places - and we have to make it presentable.  Another great problem for programmers.
 
-And don't get us started on budgeting.  Venues require deposits, hotels require commitments for room blocks, there are fixed costs (the venue is $50,000) and variable costs (each attendee costs $350 to feed for 2 days, bag & schwag are $20/each, etc)
+And don't get us started on budgeting.  Venues require deposits, hotels require commitments for room blocks, there are fixed costs (the venue is $450,000) and variable costs (each attendee costs $350 to feed for 2 days, bag & schwag are $20/each, etc)  We need a way to show how far off track we are with fixed and variable costs accounted for so we can make decisions that lead us towards a conference that is not in the red, nor overpriced.  Just above break-even is best, and it's crazy-hard to do.
 
 We don't have to tackle it all up front, but that is a rough list of the things that would be awesome to end up with.  A single home for all the data.  A System of Record for a conference.
 
