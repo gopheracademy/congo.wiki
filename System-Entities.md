@@ -1,5 +1,6 @@
 ## Rough Entity List
-* conference - a single occurrence of an event that might be scheduled yearly, quarterly, etc.
+* event - a single occurrence of an conference that might be scheduled yearly, quarterly, etc.
+* conference - global entity that may have multiple occurences (yearly, quarterly)
 * Attendee
   - contact info
   - belongs to a conference
