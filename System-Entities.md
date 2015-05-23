@@ -2,7 +2,11 @@
 * Attendee
 * Interested in Attendee (attendee prospect)
 * Sponsor
-* Prospective Sponsor
+  - sponsors have levels
+  - sponsors have a set of contacts with contact types (marketing, technical)
+  - sponsors have assets (logos)
+  - sponsors have an about-us blurb (text for the web sponsor page)
+* Prospective Sponsor  (just a field of sponsor)
 * Sponsor Contacts (marketing, sales, technical, etc)
 * Speaker
 * Speaker Candidate (submitted CFP)
