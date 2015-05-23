@@ -20,3 +20,7 @@
 * Event (external things that don't consume a conference room) -- pub crawl, 5k run
 * Vendor
 * Task
+* Venue
+  - has rooms
+  - has URL
+  - address
