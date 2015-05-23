@@ -1,5 +1,8 @@
 ## Rough Entity List
+* conference - a single occurrence of an event that might be scheduled yearly, quarterly, etc.
 * Attendee
+  - contact info
+  - belongs to a conference
 * Interested in Attendee (attendee prospect)
 * Sponsor
   - sponsors have levels
