@@ -8,13 +8,15 @@ This page describes the users of Congo and the tasks that they should be able to
 * Event Planner can add Events to a conference - an Event is an instance of a conference. GopherCon 2015 is an event
 * Event Planner can change details about a Conference and an Event
 * Event Planner can Accept a Proposal to Speak
-
+* Event Planner can add a Vendor Proposal to an Event
+* Event Planner can accept a Vendor Proposal to an Event
 
 ### Speaker - a person who would like to speak at an EVENT
 * Speaker can log into an Event and make a Proposal to speak
 * Speaker can log into an Event and change details about a Proposal
 * Speaker can log into the System and create a Speaker Profile
 * Speaker must create a Speaker Profile before Speaker can create a Proposal
+
 
 ### CFP Reviewer - a person who rates PROPOSALS for suitability at an EVENT
 * Reviewer can log into an Event and review Proposals
@@ -32,3 +34,12 @@ This page describes the users of Congo and the tasks that they should be able to
 * Vendor can log into the website and view event details
   - Max and current attendance numbers
 * Vendor can submit invoices
+
+### Web Designer
+* Web Designer can edit HTML Templates for an EVENT's website
+* Web Designer can upload assets for use in an EVENT's website
+* Web Designer can Preview an EVENT website
+* Web Designer can choose a pre-built design for an EVENT's website
+  - prebuilt designs are groups of templates conforming to SYSTEM requirements
+
+
