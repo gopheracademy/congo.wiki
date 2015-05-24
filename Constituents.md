@@ -1,4 +1,5 @@
 This page describes the users of Congo and the tasks that they should be able to perform.  Note that many of these tasks are advanced, many versions away from the first usable version, and no attempt is made in this document to break these various tasks down into releases.  Constituents (or Actors in other parlance) represent the basis of Role Based Access Control (RBAC) requirements, too.
+_Events are overloaded, need better thought out terminology.  Maybe SERIES is GopherCon, CONFERENCE is GopherCon 2015 and EVENT is After Party_
 
 ### Administrator  - SuperUser to create Conferences
 * Administrator can log into the system and choose a Conference to work on
