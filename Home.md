@@ -35,5 +35,9 @@ We don't have to tackle it all up front, but that is a rough list of the things 
 * [Modules](https://github.com/gopheracademy/congo/wiki/Modules)
 * Deployment
 
+## Philosophy
+Where possible use good external libraries.  Contribute required changes back to those open source libraries.  Extract and make available generalized tools that we create that are usable outside Congo.  Be a OSS community member.
+
+
 ## License
 Congo is released under the MIT License.  Fork, contribute, send Pull Requests, use for your conferences all without licensing worries
