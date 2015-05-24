@@ -29,6 +29,7 @@ We don't have to tackle it all up front, but that is a rough list of the things 
 
 
 ## Information
+* [Constituents](https://github.com/gopheracademy/congo/wiki/Constituents) Actors in the system
 * [Planned Features](https://github.com/gopheracademy/congo/wiki/Planned-Features)
 * [Contributing](https://github.com/gopheracademy/congo/wiki/Contributing)
 * [Modules](https://github.com/gopheracademy/congo/wiki/Modules)
