@@ -1,5 +1,6 @@
 ## Planned Features
 * Registration of attendees
+* Central mailbox for conference/event planners -- we use a mail alias right now, but it's not always clear when someone responds to a question/email.  A full communication system that mimics email but stores messages in the database (and uses pop/imap to receive, smtp to send) would be preferred.
 * Register interest before tickets open for sale
 * Send updates to groups of people (registered attendees, interested people, sponsors)
 * Tracking / management of sponsors
