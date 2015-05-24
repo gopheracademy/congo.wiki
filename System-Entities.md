@@ -21,9 +21,9 @@
 * Ticket
 * Room (with attributes on sizing, capacity)
 * News Item
-* Event (external things that don't consume a conference room) -- pub crawl, 5k run
+* Schedule Item/Event/NEED DIFFERENT WORD (external things that don't consume a conference room) -- pub crawl, 5k run, speaker dinner
 * Vendor
-* Task
+* Task - a thing someone in the system must perform
 * Venue
   - has rooms
   - has URL
