@@ -10,6 +10,10 @@ This page describes the users of Congo and the tasks that they should be able to
 * Event Planner can Accept a Proposal to Speak
 * Event Planner can add a Vendor Proposal to an Event
 * Event Planner can accept a Vendor Proposal to an Event
+* Event Planner can add a Service to an Event
+* Event Planners can assign a Vendor to a Service (ABC Corp is providing WIFI to GopherCon 2015)
+* Event Planner can list Services at an event
+
 
 ### Speaker - a person who would like to speak at an EVENT
 * Speaker can log into an Event and make a Proposal to speak
